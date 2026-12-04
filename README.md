@@ -65,8 +65,9 @@ NutriTrackWeb ist eine Webplattform für selbstständige Ernährungsberaterinnen
 |---|---|
 | `01_Projekt/nutritrackweb` | Quellcode der Anwendung |
 | `02_Datenbank` | SQL-Dump und ER-Diagramm |
-| `03_Dokumentation` | Benutzer- und technische Dokumentation |
 | `06_Prototypen` | UI/UX-Prototypen |
+
+Die Benutzer- und die technische Dokumentation wurden an die Schule abgegeben und sind nicht Teil dieses Repositorys.
 
 ## Entwicklung und Veröffentlichung
 
@@ -84,7 +85,7 @@ NutriTrackWeb ist eine Webplattform für selbstständige Ernährungsberaterinnen
 - Nur die `config.php` wurde angepasst. Sie enthält die Zugangsdaten des Anbieters und liegt deshalb nicht auf GitHub.
 - HTTPS ist aktiv (Zertifikat des Anbieters).
 
-Hinweis: Die Beispielbilder und Beispiel-PDFs der Demo sind nicht im Repository enthalten.
+Hinweis: Alle Namen, Daten und Bilder in dieser Demo sind frei erfunden (Testdaten). Die Beispielfotos der Mahlzeiten stammen von Pexels (https://www.pexels.com). Die Beispiel-PDFs sind Testdateien ohne echte Inhalte.
 
 ## Projektstatus
 
