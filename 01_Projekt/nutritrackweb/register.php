@@ -666,6 +666,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="head">
             <h1><?= e($t['title']) ?></h1>
             <p><?= e($t['subtitle_lead']) ?> <?= e(sprintf($t['subtitle'], $name)) ?></p>
+            <?php
+            // Demo-Hinweis (rot): keine echten Daten eingeben
+            $demo_hinweis = [
+                'en' => 'Demo project: please do not enter real data. All information is for demonstration only.',
+                'de' => 'Demo-Projekt: Bitte geben Sie keine echten Daten ein. Alle Angaben dienen nur zur Demonstration.',
+                'pt' => 'Projeto de demonstração: não insira dados reais. Todas as informações servem apenas para demonstração.',
+            ];
+            ?>
+            <p style="color:#B3261E;font-weight:bold;"><?= e($demo_hinweis[$lang] ?? $demo_hinweis['en']) ?></p>
         </div>
 
         <div class="card">
